@@ -12,6 +12,7 @@ A curated open index of production-tested prompts for **Nano Banana 3 (`gemini-n
 
 ## Daily Video Walkthroughs & Prompt Packs
 <!-- DAILY_GUIDES_LIST -->
+- **Dec 16, 2026** — [Nano Banana 3 Transparent PNG Prompts for Die-Cut Vinyl Stickers: 2K/4K Cutouts (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-transparent-png-die-cut-sticker-prompts.html) — Generate print-ready die-cut vinyl stickers with uniform white borders and native RGBA alpha transparency for Etsy and POD shops.
 - **Dec 15, 2026** — [How to Generate Glass-Refraction 4K Transparent PNG Cutouts in Nano Banana 3 (2026 Guide)](https://nanobanana3prompts.com/blog/native-transparent-png-skincare-cutout.html) — 50s walkthrough and 3 tested native RGBA glass cutout prompts.
 
 ---
