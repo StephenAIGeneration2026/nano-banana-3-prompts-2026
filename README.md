@@ -12,6 +12,7 @@ A curated open index of production-tested prompts for **Nano Banana 3 (`gemini-n
 
 ## Daily Video Walkthroughs & Prompt Packs
 <!-- DAILY_GUIDES_LIST -->
+- **Dec 19, 2026** — [Nano Banana 3 8K Macro Product Prompts for Watches & Fine Jewelry (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-8k-macro-watch-jewelry-prompts.html) — Render brushed titanium bezels, 14k gold reflections, and sapphire crystal clarity at native 8K resolution for luxury e-commerce.
 - **Dec 18, 2026** — [Nano Banana 3 Exact HEX Color Recolor Prompts for Apparel & Shopify SKUs (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-exact-hex-color-recolor-apparel-prompts.html) — Generate 10 brand-exact apparel colorways from one studio shoot using 6-digit #HEX codes while preserving fabric weave and creases.
 - **Dec 17, 2026** — [Nano Banana 3 Layer Splitting Prompts for Product Ads: BG, Object & Text Isolation (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-layer-splitting-prompts-product-ads.html) — Split flat product posters into clean auto-inpainted backgrounds, isolated foreground SKUs, and separate typography layers in one pass.
 - **Dec 16, 2026** — [Nano Banana 3 Transparent PNG Prompts for Die-Cut Vinyl Stickers: 2K/4K Cutouts (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-transparent-png-die-cut-sticker-prompts.html) — Generate print-ready die-cut vinyl stickers with uniform white borders and native RGBA alpha transparency for Etsy and POD shops.
