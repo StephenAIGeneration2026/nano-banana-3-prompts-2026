@@ -12,6 +12,7 @@ A curated open index of production-tested prompts for **Nano Banana 3 (`gemini-n
 
 ## Daily Video Walkthroughs & Prompt Packs
 <!-- DAILY_GUIDES_LIST -->
+- **Dec 21, 2026** — [Nano Banana 3 14-Reference Character & Lookbook Consistency Prompts (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-14-reference-character-consistency-prompts.html) — Lock facial identity, wardrobe tailoring, and product details across up to 14 reference images for cohesive 8K brand lookbooks.
 - **Dec 20, 2026** — [Nano Banana 3 Editable Layered SVG Prompts for Logos, Badges & SaaS Diagrams (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-editable-layered-svg-prompts.html) — Generate clean vector emblems, quality seals, and 3-step SaaS diagrams as layered SVGs with live editable text nodes for Figma.
 - **Dec 19, 2026** — [Nano Banana 3 8K Macro Product Prompts for Watches & Fine Jewelry (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-8k-macro-watch-jewelry-prompts.html) — Render brushed titanium bezels, 14k gold reflections, and sapphire crystal clarity at native 8K resolution for luxury e-commerce.
 - **Dec 18, 2026** — [Nano Banana 3 Exact HEX Color Recolor Prompts for Apparel & Shopify SKUs (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-exact-hex-color-recolor-apparel-prompts.html) — Generate 10 brand-exact apparel colorways from one studio shoot using 6-digit #HEX codes while preserving fabric weave and creases.
