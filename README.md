@@ -12,6 +12,7 @@ A curated open index of production-tested prompts for **Nano Banana 3 (`gemini-n
 
 ## Daily Video Walkthroughs & Prompt Packs
 <!-- DAILY_GUIDES_LIST -->
+- **Dec 23, 2026** — [Nano Banana 3 Transparent PNG Prompts for 3D Glassmorphism & Clay UI Icons (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-3d-glassmorphism-ui-icon-prompts.html) — Build cohesive SaaS landing page icon sets in frosted glass or soft matte clay with clean native RGBA alpha edges.
 - **Dec 22, 2026** — [Nano Banana 3 Parallax Depth Layer Prompts for 2.5D Motion & Reels (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-parallax-depth-layer-prompts.html) — Split flat landscapes and hero scenes into Far Background, Midground, and Foreground PNG planes for instant 2.5D video motion.
 - **Dec 21, 2026** — [Nano Banana 3 14-Reference Character & Lookbook Consistency Prompts (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-14-reference-character-consistency-prompts.html) — Lock facial identity, wardrobe tailoring, and product details across up to 14 reference images for cohesive 8K brand lookbooks.
 - **Dec 20, 2026** — [Nano Banana 3 Editable Layered SVG Prompts for Logos, Badges & SaaS Diagrams (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-editable-layered-svg-prompts.html) — Generate clean vector emblems, quality seals, and 3-step SaaS diagrams as layered SVGs with live editable text nodes for Figma.
