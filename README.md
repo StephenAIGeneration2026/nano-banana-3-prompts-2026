@@ -12,6 +12,7 @@ A curated open index of production-tested prompts for **Nano Banana 3 (`gemini-n
 
 ## Daily Video Walkthroughs & Prompt Packs
 <!-- DAILY_GUIDES_LIST -->
+- **Dec 27, 2026** — [Nano Banana 3 Brand Mascot Prompts: Original 3D & Flat Cutouts on Transparent PNG (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-brand-mascot-transparent-png-prompts.html) — Design original 3D clay and flat-editorial brand mascots on native transparent PNGs—then generate consistent multi-pose sets.
 - **Dec 26, 2026** — [Nano Banana 3 8K Food & Culinary Photography Prompts: Editorial Flat-Lays (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-8k-food-culinary-photography-prompts.html) — Create appetizing 8K overhead food flat-lays and hero beverage splashes with crisp crumb textures and natural window daylight.
 - **Dec 25, 2026** — [Nano Banana 3 Packaging Label & Curved Typography Prompts: Named Font Control (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-packaging-label-typography-prompts.html) — Swap packaging headlines using named fonts like Playfair Display and Inter with realistic cylindrical warping and paper grain.
 - **Dec 24, 2026** — [Nano Banana 3 Multi-Turn Object Swap Prompts: Replace Props Without Ruining Shadows (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-shadow-safe-object-swap-prompts.html) — Swap appliances, skincare bottles, or seasonal decor inside existing lifestyle photos while keeping window light and shadows locked.
