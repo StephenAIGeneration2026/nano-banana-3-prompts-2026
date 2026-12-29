@@ -12,6 +12,7 @@ A curated open index of production-tested prompts for **Nano Banana 3 (`gemini-n
 
 ## Daily Video Walkthroughs & Prompt Packs
 <!-- DAILY_GUIDES_LIST -->
+- **Dec 30, 2026** — [Nano Banana 3 Clutter Removal & Auto-Inpainting Prompts for Clean Studio Shots (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-clutter-removal-auto-inpainting-prompts.html) — Erase tangled cables, wall outlets, reflections, and photobombers with seamless behind-object texture reconstruction.
 - **Dec 29, 2026** — [Nano Banana 3 1K/2K to 8K Upscaling Prompts: Texture-Faithful Enhancement (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-1k-to-8k-upscaling-prompts.html) — Draft fast at 1K-2K and upscale winning frames to billboard-grade 8K without plastic skin smoothing or over-sharpening halos.
 - **Dec 28, 2026** — [Nano Banana 3 8K Architectural & Interior Design Prompts: Tilt-Shift Realism (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-8k-architectural-interior-prompts.html) — Generate magazine-grade 8K Scandinavian, Japandi, and modern interior renders with dead-straight tilt-shift verticals and natural sunbeams.
 - **Dec 27, 2026** — [Nano Banana 3 Brand Mascot Prompts: Original 3D & Flat Cutouts on Transparent PNG (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-brand-mascot-transparent-png-prompts.html) — Design original 3D clay and flat-editorial brand mascots on native transparent PNGs—then generate consistent multi-pose sets.
