@@ -12,6 +12,7 @@ A curated open index of production-tested prompts for **Nano Banana 3 (`gemini-n
 
 ## Daily Video Walkthroughs & Prompt Packs
 <!-- DAILY_GUIDES_LIST -->
+- **Jan 2, 2027** — [Nano Banana 3 Exact HEX Color Prompts for Ceramics, Furniture & Home Decor (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-exact-hex-home-decor-ceramics-prompts.html) — Recolor stoneware glazes, bouclé upholstery, and matte lamps using exact #HEX values while keeping realistic specular reflections.
 - **Jan 1, 2027** — [Nano Banana 3 8K Studio Product Prompts for Luxury Fragrance & Liquid Splashes (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-luxury-fragrance-splash-8k-prompts.html) — Freeze crystal-clear water arcs, caustic light refractions, and heavy glass perfume flacons at native 8K resolution.
 - **Dec 31, 2026** — [Nano Banana 3 Transparent PNG Prompts for Footwear & Sneaker Storefronts (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-ecommerce-footwear-cutout-prompts.html) — Generate crisp side-profile and three-quarter 4K sneaker cutouts with sharp mesh laces and zero floor reflection for Shopify grids.
 - **Dec 30, 2026** — [Nano Banana 3 Clutter Removal & Auto-Inpainting Prompts for Clean Studio Shots (2026)](https://nanobanana3prompts.com/blog/nano-banana-3-clutter-removal-auto-inpainting-prompts.html) — Erase tangled cables, wall outlets, reflections, and photobombers with seamless behind-object texture reconstruction.
